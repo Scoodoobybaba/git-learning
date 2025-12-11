@@ -12,7 +12,9 @@
 -git log --oneline
 
 -git branch
--git branch pr-test-branch
--git checkout pr-test-branch
+-git branch branchname
+-git checkout branchname
+-git push
+-git merge branchname
 
 
