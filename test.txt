@@ -11,4 +11,8 @@
 -git status
 -git log --oneline
 
+-git branch
+-git branch pr-test-branch
+-git checkout pr-test-branch
+
 
