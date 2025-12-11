@@ -11,4 +11,10 @@
 -git status
 -git log --oneline
 
+-git branch
+-git branch branchname
+-git checkout branchname
+-git push
+-git merge branchname
+
 
